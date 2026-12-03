@@ -1,0 +1,7 @@
+.env*
+node_modules
+dist
+.vercel
+.data
+.git
+coverage
